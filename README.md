@@ -58,8 +58,9 @@ These methods are used for state management, movement logic, and game control.
 
 ---
 
-##  **How to Run Locally**
+##  **Installation**
 
+```bash
 # 1. Clone the repository
 git clone https://github.com/your-username/game-2048.git
 
